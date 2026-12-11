@@ -1,0 +1,14 @@
+{
+  "appId": "it.steprank.app",
+  "appName": "STEPRANK",
+  "webDir": "www",
+  "server": {
+    "url": "https://steprank.steprank.workers.dev",
+    "cleartext": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  }
+}
