@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "STEPS": "Read"
+  },
+  "disableBackgroundJobs": true,
+  "disableReadHealthDataHistory": true,
+  "privacyPolicyUrl": "https://steprank.steprank.workers.dev/privacy.html"
+}
